@@ -1,0 +1,247 @@
+WRN 2026-11-15T13:29:43.380 ?.43       socket_watcher_start:185: Failed to remove stale socket /run/user/1000/nvim.43.0: no such file or directory
+WRN 2026-11-15T13:29:43.380 ?.43       server_start:197: Failed to start server: no such file or directory: /run/user/1000/
+ERR 2026-11-15T13:29:43.413 ?.43       vim_mktempdir:3361: tempdir root has invalid permissions (40777): /tmp/nvim.thapelo
+WRN 2026-11-15T13:29:43.413 ?.43       socket_watcher_start:185: Failed to remove stale socket /run/user/1000/fzf-lua.1794742183.43.1: no such file or directory
+WRN 2026-11-15T13:29:43.413 ?.43       server_start:197: Failed to start server: no such file or directory: /run/user/1000/
+WRN 2026-11-15T13:29:44.205 ?.43       socket_watcher_start:185: Failed to remove stale socket /run/user/1000/nvim.43.2: no such file or directory
+WRN 2026-11-15T13:29:44.205 ?.43       server_start:197: Failed to start server: no such file or directory: /run/user/1000/
+WRN 2026-11-15T13:30:00.641 ?.43       socket_watcher_start:185: Failed to remove stale socket /run/user/1000/nvim.43.0: no such file or directory
+WRN 2026-11-15T13:30:00.641 ?.43       server_start:197: Failed to start server: no such file or directory: /run/user/1000/
+ERR 2026-11-15T13:30:00.661 ?.43       vim_mktempdir:3361: tempdir root has invalid permissions (40777): /tmp/nvim.thapelo
+WRN 2026-11-15T13:30:00.661 ?.43       socket_watcher_start:185: Failed to remove stale socket /run/user/1000/fzf-lua.1794742200.43.1: no such file or directory
+WRN 2026-11-15T13:30:00.661 ?.43       server_start:197: Failed to start server: no such file or directory: /run/user/1000/
+WRN 2026-11-15T13:30:26.345 ?.43       socket_watcher_start:185: Failed to remove stale socket /run/user/1000/nvim.43.0: no such file or directory
+WRN 2026-11-15T13:30:26.345 ?.43       server_start:197: Failed to start server: no such file or directory: /run/user/1000/
+ERR 2026-11-15T13:30:26.373 ?.43       vim_mktempdir:3361: tempdir root has invalid permissions (40777): /tmp/nvim.thapelo
+WRN 2026-11-15T13:30:26.373 ?.43       socket_watcher_start:185: Failed to remove stale socket /run/user/1000/fzf-lua.1794742226.43.1: no such file or directory
+WRN 2026-11-15T13:30:26.373 ?.43       server_start:197: Failed to start server: no such file or directory: /run/user/1000/
+WRN 2026-11-15T13:31:02.308 ?.40       socket_watcher_start:185: Failed to remove stale socket /run/user/1000/nvim.40.0: no such file or directory
+WRN 2026-11-15T13:31:02.308 ?.40       server_start:197: Failed to start server: no such file or directory: /run/user/1000/
+ERR 2026-11-15T13:31:02.332 ?.40       vim_mktempdir:3361: tempdir root has invalid permissions (40777): /tmp/nvim.thapelo
+WRN 2026-11-15T13:31:02.332 ?.40       socket_watcher_start:185: Failed to remove stale socket /run/user/1000/fzf-lua.1794742262.40.1: no such file or directory
+WRN 2026-11-15T13:31:02.332 ?.40       server_start:197: Failed to start server: no such file or directory: /run/user/1000/
+WRN 2026-11-15T13:31:12.480 ?.43       socket_watcher_start:185: Failed to remove stale socket /run/user/1000/nvim.43.0: no such file or directory
+WRN 2026-11-15T13:31:12.480 ?.43       server_start:197: Failed to start server: no such file or directory: /run/user/1000/
+ERR 2026-11-15T13:31:12.526 ?.43       vim_mktempdir:3361: tempdir root has invalid permissions (40777): /tmp/nvim.thapelo
+WRN 2026-11-15T13:31:12.526 ?.43       socket_watcher_start:185: Failed to remove stale socket /run/user/1000/fzf-lua.1794742272.43.1: no such file or directory
+WRN 2026-11-15T13:31:12.526 ?.43       server_start:197: Failed to start server: no such file or directory: /run/user/1000/
+WRN 2026-11-15T13:31:34.573 ?.38       socket_watcher_start:185: Failed to remove stale socket /run/user/1000/nvim.38.0: no such file or directory
+WRN 2026-11-15T13:31:34.573 ?.38       server_start:197: Failed to start server: no such file or directory: /run/user/1000/
+ERR 2026-11-15T13:31:34.603 ?.38       vim_mktempdir:3361: tempdir root has invalid permissions (40777): /tmp/nvim.thapelo
+WRN 2026-11-15T13:31:34.604 ?.38       socket_watcher_start:185: Failed to remove stale socket /run/user/1000/fzf-lua.1794742294.38.1: no such file or directory
+WRN 2026-11-15T13:31:34.604 ?.38       server_start:197: Failed to start server: no such file or directory: /run/user/1000/
+WRN 2026-11-15T13:31:39.400 ?.46       socket_watcher_start:185: Failed to remove stale socket /run/user/1000/nvim.46.0: no such file or directory
+WRN 2026-11-15T13:31:39.400 ?.46       server_start:197: Failed to start server: no such file or directory: /run/user/1000/
+ERR 2026-11-15T13:31:39.440 ?.46       vim_mktempdir:3361: tempdir root has invalid permissions (40777): /tmp/nvim.thapelo
+WRN 2026-11-15T13:31:39.440 ?.46       socket_watcher_start:185: Failed to remove stale socket /run/user/1000/fzf-lua.1794742299.46.1: no such file or directory
+WRN 2026-11-15T13:31:39.440 ?.46       server_start:197: Failed to start server: no such file or directory: /run/user/1000/
+WRN 2026-11-15T13:31:43.446 ?.43       socket_watcher_start:185: Failed to remove stale socket /run/user/1000/nvim.43.0: no such file or directory
+WRN 2026-11-15T13:31:43.446 ?.43       server_start:197: Failed to start server: no such file or directory: /run/user/1000/
+ERR 2026-11-15T13:31:43.462 ?.43       vim_mktempdir:3361: tempdir root has invalid permissions (40777): /tmp/nvim.thapelo
+WRN 2026-11-15T13:31:43.462 ?.43       socket_watcher_start:185: Failed to remove stale socket /run/user/1000/fzf-lua.1794742303.43.1: no such file or directory
+WRN 2026-11-15T13:31:43.462 ?.43       server_start:197: Failed to start server: no such file or directory: /run/user/1000/
+WRN 2026-11-15T13:31:48.681 ?.42       socket_watcher_start:185: Failed to remove stale socket /run/user/1000/nvim.42.0: no such file or directory
+WRN 2026-11-15T13:31:48.681 ?.42       server_start:197: Failed to start server: no such file or directory: /run/user/1000/
+ERR 2026-11-15T13:31:48.697 ?.42       vim_mktempdir:3361: tempdir root has invalid permissions (40777): /tmp/nvim.thapelo
+WRN 2026-11-15T13:31:48.698 ?.42       socket_watcher_start:185: Failed to remove stale socket /run/user/1000/fzf-lua.1794742308.42.1: no such file or directory
+WRN 2026-11-15T13:31:48.698 ?.42       server_start:197: Failed to start server: no such file or directory: /run/user/1000/
+WRN 2026-11-15T13:31:53.072 ?.45       socket_watcher_start:185: Failed to remove stale socket /run/user/1000/nvim.45.0: no such file or directory
+WRN 2026-11-15T13:31:53.072 ?.45       server_start:197: Failed to start server: no such file or directory: /run/user/1000/
+ERR 2026-11-15T13:31:53.101 ?.45       vim_mktempdir:3361: tempdir root has invalid permissions (40777): /tmp/nvim.thapelo
+WRN 2026-11-15T13:31:53.101 ?.45       socket_watcher_start:185: Failed to remove stale socket /run/user/1000/fzf-lua.1794742313.45.1: no such file or directory
+WRN 2026-11-15T13:31:53.101 ?.45       server_start:197: Failed to start server: no such file or directory: /run/user/1000/
+WRN 2026-11-15T13:31:57.226 ?.41       socket_watcher_start:185: Failed to remove stale socket /run/user/1000/nvim.41.0: no such file or directory
+WRN 2026-11-15T13:31:57.226 ?.41       server_start:197: Failed to start server: no such file or directory: /run/user/1000/
+ERR 2026-11-15T13:31:57.269 ?.41       vim_mktempdir:3361: tempdir root has invalid permissions (40777): /tmp/nvim.thapelo
+WRN 2026-11-15T13:31:57.269 ?.41       socket_watcher_start:185: Failed to remove stale socket /run/user/1000/fzf-lua.1794742317.41.1: no such file or directory
+WRN 2026-11-15T13:31:57.269 ?.41       server_start:197: Failed to start server: no such file or directory: /run/user/1000/
+WRN 2026-11-15T13:32:01.763 ?.39       socket_watcher_start:185: Failed to remove stale socket /run/user/1000/nvim.39.0: no such file or directory
+WRN 2026-11-15T13:32:01.763 ?.39       server_start:197: Failed to start server: no such file or directory: /run/user/1000/
+ERR 2026-11-15T13:32:01.790 ?.39       vim_mktempdir:3361: tempdir root has invalid permissions (40777): /tmp/nvim.thapelo
+WRN 2026-11-15T13:32:01.790 ?.39       socket_watcher_start:185: Failed to remove stale socket /run/user/1000/fzf-lua.1794742321.39.1: no such file or directory
+WRN 2026-11-15T13:32:01.790 ?.39       server_start:197: Failed to start server: no such file or directory: /run/user/1000/
+WRN 2026-11-15T13:32:25.141 ?.38       socket_watcher_start:185: Failed to remove stale socket /run/user/1000/nvim.38.0: no such file or directory
+WRN 2026-11-15T13:32:25.142 ?.38       server_start:197: Failed to start server: no such file or directory: /run/user/1000/
+ERR 2026-11-15T13:32:25.170 ?.38       vim_mktempdir:3361: tempdir root has invalid permissions (40777): /tmp/nvim.thapelo
+WRN 2026-11-15T13:32:25.170 ?.38       socket_watcher_start:185: Failed to remove stale socket /run/user/1000/fzf-lua.1794742345.38.1: no such file or directory
+WRN 2026-11-15T13:32:25.170 ?.38       server_start:197: Failed to start server: no such file or directory: /run/user/1000/
+WRN 2026-11-15T13:32:43.406 ?.41       socket_watcher_start:185: Failed to remove stale socket /run/user/1000/nvim.41.0: no such file or directory
+WRN 2026-11-15T13:32:43.406 ?.41       server_start:197: Failed to start server: no such file or directory: /run/user/1000/
+ERR 2026-11-15T13:32:43.457 ?.41       vim_mktempdir:3361: tempdir root has invalid permissions (40777): /tmp/nvim.thapelo
+WRN 2026-11-15T13:32:43.457 ?.41       socket_watcher_start:185: Failed to remove stale socket /run/user/1000/fzf-lua.1794742363.41.1: no such file or directory
+WRN 2026-11-15T13:32:43.457 ?.41       server_start:197: Failed to start server: no such file or directory: /run/user/1000/
+WRN 2026-11-15T13:32:48.340 ?.39       socket_watcher_start:185: Failed to remove stale socket /run/user/1000/nvim.39.0: no such file or directory
+WRN 2026-11-15T13:32:48.340 ?.39       server_start:197: Failed to start server: no such file or directory: /run/user/1000/
+ERR 2026-11-15T13:32:48.369 ?.39       vim_mktempdir:3361: tempdir root has invalid permissions (40777): /tmp/nvim.thapelo
+WRN 2026-11-15T13:32:48.369 ?.39       socket_watcher_start:185: Failed to remove stale socket /run/user/1000/fzf-lua.1794742368.39.1: no such file or directory
+WRN 2026-11-15T13:32:48.369 ?.39       server_start:197: Failed to start server: no such file or directory: /run/user/1000/
+WRN 2026-11-15T13:32:59.598 ?.41       socket_watcher_start:185: Failed to remove stale socket /run/user/1000/nvim.41.0: no such file or directory
+WRN 2026-11-15T13:32:59.598 ?.41       server_start:197: Failed to start server: no such file or directory: /run/user/1000/
+ERR 2026-11-15T13:32:59.631 ?.41       vim_mktempdir:3361: tempdir root has invalid permissions (40777): /tmp/nvim.thapelo
+WRN 2026-11-15T13:32:59.631 ?.41       socket_watcher_start:185: Failed to remove stale socket /run/user/1000/fzf-lua.1794742379.41.1: no such file or directory
+WRN 2026-11-15T13:32:59.631 ?.41       server_start:197: Failed to start server: no such file or directory: /run/user/1000/
+WRN 2026-11-15T13:33:06.943 ?.38       socket_watcher_start:185: Failed to remove stale socket /run/user/1000/nvim.38.0: no such file or directory
+WRN 2026-11-15T13:33:06.943 ?.38       server_start:197: Failed to start server: no such file or directory: /run/user/1000/
+ERR 2026-11-15T13:33:06.958 ?.38       vim_mktempdir:3361: tempdir root has invalid permissions (40777): /tmp/nvim.thapelo
+WRN 2026-11-15T13:33:06.958 ?.38       socket_watcher_start:185: Failed to remove stale socket /run/user/1000/fzf-lua.1794742386.38.1: no such file or directory
+WRN 2026-11-15T13:33:06.958 ?.38       server_start:197: Failed to start server: no such file or directory: /run/user/1000/
+WRN 2026-11-15T13:34:27.375 ?.45       socket_watcher_start:185: Failed to remove stale socket /run/user/1000/nvim.45.0: no such file or directory
+WRN 2026-11-15T13:34:27.375 ?.45       server_start:197: Failed to start server: no such file or directory: /run/user/1000/
+ERR 2026-11-15T13:34:27.411 ?.45       vim_mktempdir:3361: tempdir root has invalid permissions (40777): /tmp/nvim.thapelo
+WRN 2026-11-15T13:34:27.411 ?.45       socket_watcher_start:185: Failed to remove stale socket /run/user/1000/fzf-lua.1794742467.45.1: no such file or directory
+WRN 2026-11-15T13:34:27.411 ?.45       server_start:197: Failed to start server: no such file or directory: /run/user/1000/
+WRN 2026-11-15T13:34:32.838 ?.40       socket_watcher_start:185: Failed to remove stale socket /run/user/1000/nvim.40.0: no such file or directory
+WRN 2026-11-15T13:34:32.839 ?.40       server_start:197: Failed to start server: no such file or directory: /run/user/1000/
+ERR 2026-11-15T13:34:32.876 ?.40       vim_mktempdir:3361: tempdir root has invalid permissions (40777): /tmp/nvim.thapelo
+WRN 2026-11-15T13:34:32.876 ?.40       socket_watcher_start:185: Failed to remove stale socket /run/user/1000/fzf-lua.1794742472.40.1: no such file or directory
+WRN 2026-11-15T13:34:32.876 ?.40       server_start:197: Failed to start server: no such file or directory: /run/user/1000/
+WRN 2026-11-15T13:34:42.559 ?.40       socket_watcher_start:185: Failed to remove stale socket /run/user/1000/nvim.40.0: no such file or directory
+WRN 2026-11-15T13:34:42.559 ?.40       server_start:197: Failed to start server: no such file or directory: /run/user/1000/
+ERR 2026-11-15T13:34:42.579 ?.40       vim_mktempdir:3361: tempdir root has invalid permissions (40777): /tmp/nvim.thapelo
+WRN 2026-11-15T13:34:42.579 ?.40       socket_watcher_start:185: Failed to remove stale socket /run/user/1000/fzf-lua.1794742482.40.1: no such file or directory
+WRN 2026-11-15T13:34:42.579 ?.40       server_start:197: Failed to start server: no such file or directory: /run/user/1000/
+WRN 2026-11-15T13:34:48.523 ?.44       socket_watcher_start:185: Failed to remove stale socket /run/user/1000/nvim.44.0: no such file or directory
+WRN 2026-11-15T13:34:48.523 ?.44       server_start:197: Failed to start server: no such file or directory: /run/user/1000/
+ERR 2026-11-15T13:34:48.541 ?.44       vim_mktempdir:3361: tempdir root has invalid permissions (40777): /tmp/nvim.thapelo
+WRN 2026-11-15T13:34:48.541 ?.44       socket_watcher_start:185: Failed to remove stale socket /run/user/1000/fzf-lua.1794742488.44.1: no such file or directory
+WRN 2026-11-15T13:34:48.541 ?.44       server_start:197: Failed to start server: no such file or directory: /run/user/1000/
+WRN 2026-11-15T13:35:06.875 ?.40       socket_watcher_start:185: Failed to remove stale socket /run/user/1000/nvim.40.0: no such file or directory
+WRN 2026-11-15T13:35:06.875 ?.40       server_start:197: Failed to start server: no such file or directory: /run/user/1000/
+ERR 2026-11-15T13:35:06.917 ?.40       vim_mktempdir:3361: tempdir root has invalid permissions (40777): /tmp/nvim.thapelo
+WRN 2026-11-15T13:35:06.917 ?.40       socket_watcher_start:185: Failed to remove stale socket /run/user/1000/fzf-lua.1794742506.40.1: no such file or directory
+WRN 2026-11-15T13:35:06.917 ?.40       server_start:197: Failed to start server: no such file or directory: /run/user/1000/
+WRN 2026-11-15T13:35:13.647 ?.41       socket_watcher_start:185: Failed to remove stale socket /run/user/1000/nvim.41.0: no such file or directory
+WRN 2026-11-15T13:35:13.647 ?.41       server_start:197: Failed to start server: no such file or directory: /run/user/1000/
+ERR 2026-11-15T13:35:13.670 ?.41       vim_mktempdir:3361: tempdir root has invalid permissions (40777): /tmp/nvim.thapelo
+WRN 2026-11-15T13:35:13.670 ?.41       socket_watcher_start:185: Failed to remove stale socket /run/user/1000/fzf-lua.1794742513.41.1: no such file or directory
+WRN 2026-11-15T13:35:13.670 ?.41       server_start:197: Failed to start server: no such file or directory: /run/user/1000/
+WRN 2026-11-15T13:35:19.650 ?.38       socket_watcher_start:185: Failed to remove stale socket /run/user/1000/nvim.38.0: no such file or directory
+WRN 2026-11-15T13:35:19.650 ?.38       server_start:197: Failed to start server: no such file or directory: /run/user/1000/
+ERR 2026-11-15T13:35:19.684 ?.38       vim_mktempdir:3361: tempdir root has invalid permissions (40777): /tmp/nvim.thapelo
+WRN 2026-11-15T13:35:19.685 ?.38       socket_watcher_start:185: Failed to remove stale socket /run/user/1000/fzf-lua.1794742519.38.1: no such file or directory
+WRN 2026-11-15T13:35:19.685 ?.38       server_start:197: Failed to start server: no such file or directory: /run/user/1000/
+WRN 2026-11-15T13:35:31.035 ?.39       socket_watcher_start:185: Failed to remove stale socket /run/user/1000/nvim.39.0: no such file or directory
+WRN 2026-11-15T13:35:31.035 ?.39       server_start:197: Failed to start server: no such file or directory: /run/user/1000/
+ERR 2026-11-15T13:35:31.074 ?.39       vim_mktempdir:3361: tempdir root has invalid permissions (40777): /tmp/nvim.thapelo
+WRN 2026-11-15T13:35:31.074 ?.39       socket_watcher_start:185: Failed to remove stale socket /run/user/1000/fzf-lua.1794742531.39.1: no such file or directory
+WRN 2026-11-15T13:35:31.074 ?.39       server_start:197: Failed to start server: no such file or directory: /run/user/1000/
+WRN 2026-11-15T13:35:37.545 ?.39       socket_watcher_start:185: Failed to remove stale socket /run/user/1000/nvim.39.0: no such file or directory
+WRN 2026-11-15T13:35:37.545 ?.39       server_start:197: Failed to start server: no such file or directory: /run/user/1000/
+ERR 2026-11-15T13:35:37.573 ?.39       vim_mktempdir:3361: tempdir root has invalid permissions (40777): /tmp/nvim.thapelo
+WRN 2026-11-15T13:35:37.574 ?.39       socket_watcher_start:185: Failed to remove stale socket /run/user/1000/fzf-lua.1794742537.39.1: no such file or directory
+WRN 2026-11-15T13:35:37.574 ?.39       server_start:197: Failed to start server: no such file or directory: /run/user/1000/
+WRN 2026-11-15T13:36:07.717 ?.42       socket_watcher_start:185: Failed to remove stale socket /run/user/1000/nvim.42.0: no such file or directory
+WRN 2026-11-15T13:36:07.717 ?.42       server_start:197: Failed to start server: no such file or directory: /run/user/1000/
+ERR 2026-11-15T13:36:07.745 ?.42       vim_mktempdir:3361: tempdir root has invalid permissions (40777): /tmp/nvim.thapelo
+WRN 2026-11-15T13:36:07.745 ?.42       socket_watcher_start:185: Failed to remove stale socket /run/user/1000/fzf-lua.1794742567.42.1: no such file or directory
+WRN 2026-11-15T13:36:07.745 ?.42       server_start:197: Failed to start server: no such file or directory: /run/user/1000/
+WRN 2026-11-15T13:36:22.301 ?.40       socket_watcher_start:185: Failed to remove stale socket /run/user/1000/nvim.40.0: no such file or directory
+WRN 2026-11-15T13:36:22.301 ?.40       server_start:197: Failed to start server: no such file or directory: /run/user/1000/
+ERR 2026-11-15T13:36:22.346 ?.40       vim_mktempdir:3361: tempdir root has invalid permissions (40777): /tmp/nvim.thapelo
+WRN 2026-11-15T13:36:22.347 ?.40       socket_watcher_start:185: Failed to remove stale socket /run/user/1000/fzf-lua.1794742582.40.1: no such file or directory
+WRN 2026-11-15T13:36:22.347 ?.40       server_start:197: Failed to start server: no such file or directory: /run/user/1000/
+WRN 2026-11-15T13:36:29.271 ?.40       socket_watcher_start:185: Failed to remove stale socket /run/user/1000/nvim.40.0: no such file or directory
+WRN 2026-11-15T13:36:29.271 ?.40       server_start:197: Failed to start server: no such file or directory: /run/user/1000/
+ERR 2026-11-15T13:36:29.289 ?.40       vim_mktempdir:3361: tempdir root has invalid permissions (40777): /tmp/nvim.thapelo
+WRN 2026-11-15T13:36:29.290 ?.40       socket_watcher_start:185: Failed to remove stale socket /run/user/1000/fzf-lua.1794742589.40.1: no such file or directory
+WRN 2026-11-15T13:36:29.290 ?.40       server_start:197: Failed to start server: no such file or directory: /run/user/1000/
+WRN 2026-11-15T13:36:35.588 ?.43       socket_watcher_start:185: Failed to remove stale socket /run/user/1000/nvim.43.0: no such file or directory
+WRN 2026-11-15T13:36:35.588 ?.43       server_start:197: Failed to start server: no such file or directory: /run/user/1000/
+ERR 2026-11-15T13:36:35.612 ?.43       vim_mktempdir:3361: tempdir root has invalid permissions (40777): /tmp/nvim.thapelo
+WRN 2026-11-15T13:36:35.613 ?.43       socket_watcher_start:185: Failed to remove stale socket /run/user/1000/fzf-lua.1794742595.43.1: no such file or directory
+WRN 2026-11-15T13:36:35.613 ?.43       server_start:197: Failed to start server: no such file or directory: /run/user/1000/
+WRN 2026-11-15T13:36:40.319 ?.42       socket_watcher_start:185: Failed to remove stale socket /run/user/1000/nvim.42.0: no such file or directory
+WRN 2026-11-15T13:36:40.319 ?.42       server_start:197: Failed to start server: no such file or directory: /run/user/1000/
+ERR 2026-11-15T13:36:40.340 ?.42       vim_mktempdir:3361: tempdir root has invalid permissions (40777): /tmp/nvim.thapelo
+WRN 2026-11-15T13:36:40.340 ?.42       socket_watcher_start:185: Failed to remove stale socket /run/user/1000/fzf-lua.1794742600.42.1: no such file or directory
+WRN 2026-11-15T13:36:40.340 ?.42       server_start:197: Failed to start server: no such file or directory: /run/user/1000/
+WRN 2026-11-15T13:36:48.269 ?.41       socket_watcher_start:185: Failed to remove stale socket /run/user/1000/nvim.41.0: no such file or directory
+WRN 2026-11-15T13:36:48.269 ?.41       server_start:197: Failed to start server: no such file or directory: /run/user/1000/
+ERR 2026-11-15T13:36:48.289 ?.41       vim_mktempdir:3361: tempdir root has invalid permissions (40777): /tmp/nvim.thapelo
+WRN 2026-11-15T13:36:48.289 ?.41       socket_watcher_start:185: Failed to remove stale socket /run/user/1000/fzf-lua.1794742608.41.1: no such file or directory
+WRN 2026-11-15T13:36:48.289 ?.41       server_start:197: Failed to start server: no such file or directory: /run/user/1000/
+WRN 2026-11-15T13:36:56.268 ?.44       socket_watcher_start:185: Failed to remove stale socket /run/user/1000/nvim.44.0: no such file or directory
+WRN 2026-11-15T13:36:56.268 ?.44       server_start:197: Failed to start server: no such file or directory: /run/user/1000/
+ERR 2026-11-15T13:36:56.342 ?.44       vim_mktempdir:3361: tempdir root has invalid permissions (40777): /tmp/nvim.thapelo
+WRN 2026-11-15T13:36:56.342 ?.44       socket_watcher_start:185: Failed to remove stale socket /run/user/1000/fzf-lua.1794742616.44.1: no such file or directory
+WRN 2026-11-15T13:36:56.342 ?.44       server_start:197: Failed to start server: no such file or directory: /run/user/1000/
+WRN 2026-11-15T13:37:01.910 ?.41       socket_watcher_start:185: Failed to remove stale socket /run/user/1000/nvim.41.0: no such file or directory
+WRN 2026-11-15T13:37:01.910 ?.41       server_start:197: Failed to start server: no such file or directory: /run/user/1000/
+ERR 2026-11-15T13:37:01.942 ?.41       vim_mktempdir:3361: tempdir root has invalid permissions (40777): /tmp/nvim.thapelo
+WRN 2026-11-15T13:37:01.942 ?.41       socket_watcher_start:185: Failed to remove stale socket /run/user/1000/fzf-lua.1794742621.41.1: no such file or directory
+WRN 2026-11-15T13:37:01.942 ?.41       server_start:197: Failed to start server: no such file or directory: /run/user/1000/
+WRN 2026-11-15T13:37:08.685 ?.41       socket_watcher_start:185: Failed to remove stale socket /run/user/1000/nvim.41.0: no such file or directory
+WRN 2026-11-15T13:37:08.685 ?.41       server_start:197: Failed to start server: no such file or directory: /run/user/1000/
+ERR 2026-11-15T13:37:08.716 ?.41       vim_mktempdir:3361: tempdir root has invalid permissions (40777): /tmp/nvim.thapelo
+WRN 2026-11-15T13:37:08.716 ?.41       socket_watcher_start:185: Failed to remove stale socket /run/user/1000/fzf-lua.1794742628.41.1: no such file or directory
+WRN 2026-11-15T13:37:08.716 ?.41       server_start:197: Failed to start server: no such file or directory: /run/user/1000/
+WRN 2026-11-15T13:37:15.737 ?.41       socket_watcher_start:185: Failed to remove stale socket /run/user/1000/nvim.41.0: no such file or directory
+WRN 2026-11-15T13:37:15.737 ?.41       server_start:197: Failed to start server: no such file or directory: /run/user/1000/
+ERR 2026-11-15T13:37:15.768 ?.41       vim_mktempdir:3361: tempdir root has invalid permissions (40777): /tmp/nvim.thapelo
+WRN 2026-11-15T13:37:15.768 ?.41       socket_watcher_start:185: Failed to remove stale socket /run/user/1000/fzf-lua.1794742635.41.1: no such file or directory
+WRN 2026-11-15T13:37:15.768 ?.41       server_start:197: Failed to start server: no such file or directory: /run/user/1000/
+WRN 2026-11-15T13:37:28.948 ?.42       socket_watcher_start:185: Failed to remove stale socket /run/user/1000/nvim.42.0: no such file or directory
+WRN 2026-11-15T13:37:28.948 ?.42       server_start:197: Failed to start server: no such file or directory: /run/user/1000/
+ERR 2026-11-15T13:37:28.978 ?.42       vim_mktempdir:3361: tempdir root has invalid permissions (40777): /tmp/nvim.thapelo
+WRN 2026-11-15T13:37:28.979 ?.42       socket_watcher_start:185: Failed to remove stale socket /run/user/1000/fzf-lua.1794742648.42.1: no such file or directory
+WRN 2026-11-15T13:37:28.979 ?.42       server_start:197: Failed to start server: no such file or directory: /run/user/1000/
+WRN 2026-11-15T13:37:34.466 ?.41       socket_watcher_start:185: Failed to remove stale socket /run/user/1000/nvim.41.0: no such file or directory
+WRN 2026-11-15T13:37:34.466 ?.41       server_start:197: Failed to start server: no such file or directory: /run/user/1000/
+ERR 2026-11-15T13:37:34.514 ?.41       vim_mktempdir:3361: tempdir root has invalid permissions (40777): /tmp/nvim.thapelo
+WRN 2026-11-15T13:37:34.514 ?.41       socket_watcher_start:185: Failed to remove stale socket /run/user/1000/fzf-lua.1794742654.41.1: no such file or directory
+WRN 2026-11-15T13:37:34.514 ?.41       server_start:197: Failed to start server: no such file or directory: /run/user/1000/
+WRN 2026-11-15T13:37:53.328 ?.42       socket_watcher_start:185: Failed to remove stale socket /run/user/1000/nvim.42.0: no such file or directory
+WRN 2026-11-15T13:37:53.328 ?.42       server_start:197: Failed to start server: no such file or directory: /run/user/1000/
+ERR 2026-11-15T13:37:53.366 ?.42       vim_mktempdir:3361: tempdir root has invalid permissions (40777): /tmp/nvim.thapelo
+WRN 2026-11-15T13:37:53.367 ?.42       socket_watcher_start:185: Failed to remove stale socket /run/user/1000/fzf-lua.1794742673.42.1: no such file or directory
+WRN 2026-11-15T13:37:53.367 ?.42       server_start:197: Failed to start server: no such file or directory: /run/user/1000/
+WRN 2026-11-15T13:37:58.773 ?.41       socket_watcher_start:185: Failed to remove stale socket /run/user/1000/nvim.41.0: no such file or directory
+WRN 2026-11-15T13:37:58.773 ?.41       server_start:197: Failed to start server: no such file or directory: /run/user/1000/
+ERR 2026-11-15T13:37:58.801 ?.41       vim_mktempdir:3361: tempdir root has invalid permissions (40777): /tmp/nvim.thapelo
+WRN 2026-11-15T13:37:58.802 ?.41       socket_watcher_start:185: Failed to remove stale socket /run/user/1000/fzf-lua.1794742678.41.1: no such file or directory
+WRN 2026-11-15T13:37:58.802 ?.41       server_start:197: Failed to start server: no such file or directory: /run/user/1000/
+WRN 2026-11-15T13:38:05.210 ?.41       socket_watcher_start:185: Failed to remove stale socket /run/user/1000/nvim.41.0: no such file or directory
+WRN 2026-11-15T13:38:05.210 ?.41       server_start:197: Failed to start server: no such file or directory: /run/user/1000/
+ERR 2026-11-15T13:38:05.246 ?.41       vim_mktempdir:3361: tempdir root has invalid permissions (40777): /tmp/nvim.thapelo
+WRN 2026-11-15T13:38:05.246 ?.41       socket_watcher_start:185: Failed to remove stale socket /run/user/1000/fzf-lua.1794742685.41.1: no such file or directory
+WRN 2026-11-15T13:38:05.246 ?.41       server_start:197: Failed to start server: no such file or directory: /run/user/1000/
+WRN 2026-11-15T13:38:11.010 ?.37       socket_watcher_start:185: Failed to remove stale socket /run/user/1000/nvim.37.0: no such file or directory
+WRN 2026-11-15T13:38:11.010 ?.37       server_start:197: Failed to start server: no such file or directory: /run/user/1000/
+ERR 2026-11-15T13:38:11.026 ?.37       vim_mktempdir:3361: tempdir root has invalid permissions (40777): /tmp/nvim.thapelo
+WRN 2026-11-15T13:38:11.026 ?.37       socket_watcher_start:185: Failed to remove stale socket /run/user/1000/fzf-lua.1794742691.37.1: no such file or directory
+WRN 2026-11-15T13:38:11.026 ?.37       server_start:197: Failed to start server: no such file or directory: /run/user/1000/
+WRN 2026-11-15T13:38:16.289 ?.39       socket_watcher_start:185: Failed to remove stale socket /run/user/1000/nvim.39.0: no such file or directory
+WRN 2026-11-15T13:38:16.289 ?.39       server_start:197: Failed to start server: no such file or directory: /run/user/1000/
+ERR 2026-11-15T13:38:16.321 ?.39       vim_mktempdir:3361: tempdir root has invalid permissions (40777): /tmp/nvim.thapelo
+WRN 2026-11-15T13:38:16.321 ?.39       socket_watcher_start:185: Failed to remove stale socket /run/user/1000/fzf-lua.1794742696.39.1: no such file or directory
+WRN 2026-11-15T13:38:16.321 ?.39       server_start:197: Failed to start server: no such file or directory: /run/user/1000/
+WRN 2026-11-15T13:38:26.747 ?.39       socket_watcher_start:185: Failed to remove stale socket /run/user/1000/nvim.39.0: no such file or directory
+WRN 2026-11-15T13:38:26.747 ?.39       server_start:197: Failed to start server: no such file or directory: /run/user/1000/
+ERR 2026-11-15T13:38:26.781 ?.39       vim_mktempdir:3361: tempdir root has invalid permissions (40777): /tmp/nvim.thapelo
+WRN 2026-11-15T13:38:26.782 ?.39       socket_watcher_start:185: Failed to remove stale socket /run/user/1000/fzf-lua.1794742706.39.1: no such file or directory
+WRN 2026-11-15T13:38:26.782 ?.39       server_start:197: Failed to start server: no such file or directory: /run/user/1000/
+WRN 2026-11-15T13:38:38.215 ?.42       socket_watcher_start:185: Failed to remove stale socket /run/user/1000/nvim.42.0: no such file or directory
+WRN 2026-11-15T13:38:38.215 ?.42       server_start:197: Failed to start server: no such file or directory: /run/user/1000/
+ERR 2026-11-15T13:38:38.259 ?.42       vim_mktempdir:3361: tempdir root has invalid permissions (40777): /tmp/nvim.thapelo
+WRN 2026-11-15T13:38:38.259 ?.42       socket_watcher_start:185: Failed to remove stale socket /run/user/1000/fzf-lua.1794742718.42.1: no such file or directory
+WRN 2026-11-15T13:38:38.259 ?.42       server_start:197: Failed to start server: no such file or directory: /run/user/1000/
+WRN 2026-11-15T13:38:49.242 ?.39       socket_watcher_start:185: Failed to remove stale socket /run/user/1000/nvim.39.0: no such file or directory
+WRN 2026-11-15T13:38:49.242 ?.39       server_start:197: Failed to start server: no such file or directory: /run/user/1000/
+ERR 2026-11-15T13:38:49.274 ?.39       vim_mktempdir:3361: tempdir root has invalid permissions (40777): /tmp/nvim.thapelo
+WRN 2026-11-15T13:38:49.274 ?.39       socket_watcher_start:185: Failed to remove stale socket /run/user/1000/fzf-lua.1794742729.39.1: no such file or directory
+WRN 2026-11-15T13:38:49.274 ?.39       server_start:197: Failed to start server: no such file or directory: /run/user/1000/
+WRN 2026-11-15T13:39:03.998 ?.43       socket_watcher_start:185: Failed to remove stale socket /run/user/1000/nvim.43.0: no such file or directory
+WRN 2026-11-15T13:39:03.998 ?.43       server_start:197: Failed to start server: no such file or directory: /run/user/1000/
+ERR 2026-11-15T13:39:04.040 ?.43       vim_mktempdir:3361: tempdir root has invalid permissions (40777): /tmp/nvim.thapelo
+WRN 2026-11-15T13:39:04.040 ?.43       socket_watcher_start:185: Failed to remove stale socket /run/user/1000/fzf-lua.1794742744.43.1: no such file or directory
+WRN 2026-11-15T13:39:04.040 ?.43       server_start:197: Failed to start server: no such file or directory: /run/user/1000/
+WRN 2026-11-15T13:39:18.728 ?.43       socket_watcher_start:185: Failed to remove stale socket /run/user/1000/nvim.43.0: no such file or directory
+WRN 2026-11-15T13:39:18.728 ?.43       server_start:197: Failed to start server: no such file or directory: /run/user/1000/
+ERR 2026-11-15T13:39:18.751 ?.43       vim_mktempdir:3361: tempdir root has invalid permissions (40777): /tmp/nvim.thapelo
+WRN 2026-11-15T13:39:18.752 ?.43       socket_watcher_start:185: Failed to remove stale socket /run/user/1000/fzf-lua.1794742758.43.1: no such file or directory
+WRN 2026-11-15T13:39:18.752 ?.43       server_start:197: Failed to start server: no such file or directory: /run/user/1000/
+WRN 2026-11-15T13:39:23.578 ?.41       socket_watcher_start:185: Failed to remove stale socket /run/user/1000/nvim.41.0: no such file or directory
+WRN 2026-11-15T13:39:23.578 ?.41       server_start:197: Failed to start server: no such file or directory: /run/user/1000/
+ERR 2026-11-15T13:39:23.605 ?.41       vim_mktempdir:3361: tempdir root has invalid permissions (40777): /tmp/nvim.thapelo
+WRN 2026-11-15T13:39:23.605 ?.41       socket_watcher_start:185: Failed to remove stale socket /run/user/1000/fzf-lua.1794742763.41.1: no such file or directory
+WRN 2026-11-15T13:39:23.605 ?.41       server_start:197: Failed to start server: no such file or directory: /run/user/1000/
